@@ -1,9 +1,6 @@
 cmake_minimum_required(VERSION 3.16)
-project(Linked_List LANGUAGES C)
+project(CircularLinkedList LANGUAGES C)
 
-add_executable(main
-    main.c
-    src/CLL.c
-)
+add_library(circular_linked_list STATIC src/CLL.c)
 
-target_include_directories(main PRIVATE include)
+target_include_directories(circular_linked_list PUBLIC include)

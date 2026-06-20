@@ -1,9 +1,6 @@
 cmake_minimum_required(VERSION 3.16)
-project(Linked_List LANGUAGES C)
+project(DoublyLinkedList LANGUAGES C)
 
-add_executable(main
-    main.c
-    src/DLL.c
-)
+add_library(doubly_linked_list STATIC src/DLL.c)
 
-target_include_directories(main PRIVATE include)
+target_include_directories(doubly_linked_list PUBLIC include)

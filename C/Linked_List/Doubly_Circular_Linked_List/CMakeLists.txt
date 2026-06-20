@@ -1,9 +1,6 @@
 cmake_minimum_required(VERSION 3.16)
-project(Linked_List LANGUAGES C)
+project(DoublyCircularLinkedList LANGUAGES C)
 
-add_executable(main
-    main.c
-    src/DCLL.c
-)
+add_library(doubly_circular_linked_list STATIC src/DCLL.c)
 
-target_include_directories(main PRIVATE include)
+target_include_directories(doubly_circular_linked_list PUBLIC include)

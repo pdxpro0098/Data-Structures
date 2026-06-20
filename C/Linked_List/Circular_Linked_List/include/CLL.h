@@ -1,13 +1,11 @@
 #include <stdlib.h>
 
-typedef struct Node
-{
+typedef struct Node {
     int data;
     struct Node *next;
 } Node;
 
-typedef struct CList
-{
+typedef struct CList {
     int size;
     Node *head;
 } CList;

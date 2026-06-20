@@ -2,9 +2,9 @@
 #include <stdlib.h>
 
 typedef struct {
-  int *array;
-  int capacity;
-  int length;
+    int *array;
+    int capacity;
+    int length;
 } ARRAY;
 
 void ARRAY_init(ARRAY *);
