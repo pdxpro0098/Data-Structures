@@ -4,3 +4,6 @@ project(DoublyCircularLinkedList LANGUAGES C)
 add_library(doubly_circular_linked_list STATIC src/DCLL.c)
 
 target_include_directories(doubly_circular_linked_list PUBLIC include)
+
+add_executable(doubly_circular_linked_list_demo main.c)
+target_link_libraries(doubly_circular_linked_list_demo PRIVATE doubly_circular_linked_list)
