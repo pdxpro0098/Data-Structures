@@ -1,11 +1,10 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-typedef struct
-{
-    int *array;
-    int capacity;
-    int length;
+typedef struct {
+  int *array;
+  int capacity;
+  int length;
 } ARRAY;
 
 void ARRAY_init(ARRAY *);

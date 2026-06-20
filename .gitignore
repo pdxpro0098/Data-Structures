@@ -5,3 +5,7 @@ Compile_run.bat
 .vscode/
 .zed/
 build/
+CMakeCache.txt
+cmake_install.cmake
+build.ninja
+CMakeFiles/
