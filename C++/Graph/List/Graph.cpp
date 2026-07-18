@@ -30,6 +30,34 @@ GRAPH::GRAPH(vector<char> vertices)
 
 void GRAPH::__addEdge(char src, char dest)
 {
+    VERTEX *temp = nullptr;
+    for (VERTEX *node : this->vertices)
+    {
+        if (node->name == src)
+        {
+            temp = node;
+            break;
+        }
+    }
+
+    while (temp->next != nullptr)
+    {
+        temp = temp->next;
+    }
+
+    VERTEX *newVertex = new VERTEX(dest);
+    temp->next = newVertex;
+}
+
+void GRAPH::addEdgeUnDirected(char src, char dest)
+{
+    __addEdge(src, dest);
+    __addEdge(dest, src);
+}
+
+void GRAPH::addEdgeDirected(char src, char dest)
+{
+    __addEdge(src, dest);
 }
 
 void GRAPH::addNode(char name)
