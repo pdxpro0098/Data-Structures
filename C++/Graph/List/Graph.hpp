@@ -13,10 +13,10 @@ private:
         VERTEX *next;
 
         VERTEX(char);
-        static VERTEX create_vertex(char);
+        static VERTEX *create_vertex(char);
     };
 
-    vector<VERTEX> vertices;
+    vector<VERTEX *> vertices;
     int edges;
     void __addEdge(char, char);
 
@@ -25,6 +25,7 @@ public:
     GRAPH();
     void addEdgeUnDirected(char, char);
     void addEdgeDirected(char, char);
+    void addNode(char);
     void printHeadList();
     void printEdges(char);
     void printGraph();
