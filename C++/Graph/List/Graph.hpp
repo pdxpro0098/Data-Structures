@@ -18,7 +18,7 @@ private:
     };
 
     vector<VERTEX *> vertices;
-    int edges;
+    int edgeCount;
     void __addEdge(char, char);
 
 public:

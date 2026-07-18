@@ -5,10 +5,11 @@ int main()
     vector<char> vertices = {'A', 'B', 'C', 'D'};
     GRAPH grp(vertices);
 
-    grp.__addEdge('A', 'B');
-    grp.__addEdge('A', 'C');
-    grp.__addEdge('A', 'D');
+    grp.addEdgeDirected('A', 'B');
+    grp.addEdgeDirected('A', 'B');
+    grp.addEdgeDirected('A', 'C');
+    grp.addEdgeDirected('A', 'D');
 
-    grp.printEdges('A');
+    grp.printGraph();
     return 0;
 }

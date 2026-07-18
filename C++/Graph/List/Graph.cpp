@@ -14,13 +14,13 @@ GRAPH::VERTEX *GRAPH::VERTEX::create_vertex(char name)
 
 GRAPH::GRAPH()
 {
-    this->edges = 0;
+    this->edgeCount = 0;
     this->vertices;
 }
 
 GRAPH::GRAPH(vector<char> vertices)
 {
-    this->edges = 0;
+    this->edgeCount = 0;
     for (char nodeName : vertices)
     {
         VERTEX *v = VERTEX::create_vertex(nodeName);
@@ -47,6 +47,7 @@ void GRAPH::__addEdge(char src, char dest)
 
     VERTEX *newVertex = new VERTEX(dest);
     temp->next = newVertex;
+    this->edgeCount++;
 }
 
 void GRAPH::addEdgeUnDirected(char src, char dest)
@@ -85,10 +86,21 @@ void GRAPH::printEdges(char vertex)
         }
     }
 
+    cout << vertex << "->";
     while (temp->next != nullptr)
     {
-        cout << temp->name << "\n";
         temp = temp->next;
+        cout << temp->name << "->";
+    }
+    cout << "null";
+    cout << "\n";
+}
+
+void GRAPH::printGraph()
+{
+    for (VERTEX *node : this->vertices)
+    {
+        printEdges(node->name);
     }
 }
 
