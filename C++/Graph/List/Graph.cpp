@@ -34,18 +34,37 @@ void GRAPH::__addEdge(char src, char dest)
 
 void GRAPH::addNode(char name)
 {
-    VERTEX *v = VERTEX::create_vertex(name);
-    this->vertices.push_back(v);
+    VERTEX *newVertex = VERTEX::create_vertex(name);
+    this->vertices.push_back(newVertex);
 }
 
 void GRAPH::printHeadList()
 {
-    for (int i = 0; i < this->vertices.size(); i++)
+    for (VERTEX *node : this->vertices)
     {
-        std::cout << this->vertices[i]->name << "\n";
+        cout << node->name << "\n";
     }
 }
 
 void GRAPH::printEdges(char vertex)
 {
+    VERTEX *temp;
+    for (VERTEX *node : this->vertices)
+    {
+        if (node->name == vertex)
+        {
+            temp = node;
+        }
+    }
+
+    while (temp->next != nullptr)
+    {
+        cout << temp->name << "\n";
+        temp = temp->next;
+    }
+}
+
+int GRAPH::vertexCount()
+{
+    return this->vertices.size();
 }

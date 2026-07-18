@@ -1,6 +1,7 @@
 #include <iostream>
 #include <vector>
 
+using std::cout;
 using std::vector;
 
 class GRAPH
@@ -18,9 +19,9 @@ private:
 
     vector<VERTEX *> vertices;
     int edges;
-    void __addEdge(char, char);
 
 public:
+    void __addEdge(char, char);
     GRAPH(vector<char>);
     GRAPH();
     void addEdgeUnDirected(char, char);
