@@ -12,22 +12,27 @@ GRAPH::GRAPH()
     this->edges = 0;
 }
 
-void GRAPH::__addEdge(char src, char dest)
+void GRAPH::__addEdge(int src, int dest)
 {
+    this->graph[src][dest] = 1;
 }
 
-void GRAPH::addEdgeUnDirected(char src, char dest)
+void GRAPH::addEdgeUnDirected(int src, int dest)
 {
+    this->graph[src][dest] = 1;
+    this->graph[dest][src] = 1;
 }
 
-void GRAPH::addEdgeDirected(char src, char dest)
+void GRAPH::addEdgeDirected(int src, int dest)
 {
+    this->graph[src][dest] = 1;
 }
 
 void GRAPH::printHeadList()
 {
 }
-void GRAPH::printEdges(char)
+
+void GRAPH::printEdges(int src)
 {
 }
 

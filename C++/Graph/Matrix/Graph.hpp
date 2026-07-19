@@ -10,16 +10,16 @@ private:
     int edges;
     vector<char> vertices;
     vector<vector<int>> graph;
-    void __addEdge(char, char);
+    void __addEdge(int, int);
 
 public:
     GRAPH();
     GRAPH(vector<char>);
     void addNode(char);
-    void addEdgeUnDirected(char, char);
-    void addEdgeDirected(char, char);
+    void addEdgeUnDirected(int, int);
+    void addEdgeDirected(int, int);
     void printHeadList();
-    void printEdges(char);
+    void printEdges(int);
     void printGraph();
     void BFS();
     void DFS();
