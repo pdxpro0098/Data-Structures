@@ -1,6 +1,7 @@
 *.exe
 *.class
 temp.*
+Compile_run.bat
 .vscode/
 .zed/
-Compile_run.bat
+build/
